@@ -1,0 +1,230 @@
+#divPrincipal {
+    display: flex;
+    background-color: black;
+    color: antiquewhite;
+    text-align: center;
+    height: 300px;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+body {
+    background-color: #F9F6EF;
+
+}
+
+#seccionCabecera {
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 40px;
+}
+
+.tituloPrincipal {
+    color: #4f4f27;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.subtituloTexto {
+    color: #8c8c6f;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-top: 0;
+}
+
+#gridContenedor {
+    /*esto es para que el gridContenedor tenga 3 columnas, la primera y la segunda ocupan el 30% del espacio cada una, y la tercera ocupa el resto del espacio*/
+    display: grid;
+    grid-template-columns: 15% 15% 15% 15% 15% auto;
+    gap: 20px;
+    grid-auto-rows: 250px;
+}
+
+#gridContenedor>div {
+    /*esto es para que el divConfiguracion tenga un div dentro de el, y ese div tenga estas propiedades, estas anotaciones son de su clase profe*/
+    background-color: white;
+    border: 2px solid black;
+
+
+
+}
+
+.tarjeta-larga {
+
+    grid-row: span 2;
+
+}
+
+#textoDebajo {
+    text-align: center;
+    margin-top: 80px;
+    margin-bottom: 50px;
+}
+
+.textoBrand {
+    color: #4f4f27;
+    font-size: 14px;
+
+    margin-bottom: 40px;
+}
+
+
+.contenedorBoton {
+    display: flex;
+    justify-content: center;
+}
+
+#botonShowMore {
+    background-color: #ffca28;
+    color: #000000;
+    font-weight: bold;
+    font-size: 16px;
+    text-align: center;
+    padding: 15px 40px;
+
+    border: 1px solid black;
+}
+
+.tarjeta {
+    background-color: gray;
+
+    border: 2px dotted black;
+
+    color: rgb(2, 2, 2);
+    padding: 20px;
+    border-radius: 10px;
+
+    .empujaAbajo {
+        margin-top: 100000px;
+    }
+}
+
+---------------------------------------- #bodyPagina2 {
+    background-color: white;
+
+    margin: 0;
+    padding: 0;
+}
+
+#seccionEncabezadoPagina2 {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+
+#tituloPrincipalPagina2 {
+    font-size: 55px;
+    margin: 0;
+}
+
+
+#contenedorTarjetasPagina2 {
+    display: grid;
+    grid-template-columns: repeat(4, 260px);
+    justify-content: center;
+    gap: 20px;
+    padding: 60px 20px;
+}
+
+
+#tarjetaIndividualPagina2 {
+    background-color: white;
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+}
+
+#cuadroImagenPagina2 {
+    background-color: #e0e0e0;
+    height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid black;
+    font-weight: bold;
+}
+
+#tituloTarjetaPagina2 {
+    color: #d81b60;
+    padding: 15px 15px 5px 15px;
+    margin: 0;
+    font-size: 20px;
+}
+
+
+#textoTarjetaPagina2 {
+    color: #666666;
+    padding: 0 15px 15px 15px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+#seccionPiePagina2 {
+    background-color: #1a0a2a;
+    color: #ff4081;
+    text-align: center;
+    padding: 40px 0;
+}
+
+#textoPiePagina2 {
+    font-size: 50px;
+    margin: 0;
+}
+
+---------------------------------------------- #bodyPagina3 {
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    margin: 0 auto;
+    max-width: 1100px;
+}
+
+
+#contenedorSuperiorPagina3 {
+    display: grid;
+    grid-template-columns: 68% 28%;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+#imagenPrincipalPagina3,
+#miniGaleriaDerechaPagina3 {
+    border: 1px solid black;
+    
+    background-color: #e0e0e0;
+}
+
+
+#contenedorSeisTrabajosPagina3 {
+    display: grid;
+   
+    grid-template-columns: 33.3% 33.3% 33.3%;
+    gap: 0;
+    margin-bottom: 40px;
+}
+
+#cuadroTrabajoPagina3 {
+    background-color: #f0f0f0;
+    height: 180px;
+    border: 1px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+#contenedorTextosFinalesPagina3 {
+    display: grid;
+    grid-template-columns: 48% 48%;
+    justify-content: space-between;
+}
+
+#parrafoLoremPagina3 {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.5;
+}
